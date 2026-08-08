@@ -1,29 +1,13 @@
 version: '3.8'
 
 services:
-  db:
-    image: postgres:16-alpine
-    container_name: postgres-db
-    environment:
-      POSTGRES_DB: LegalCase
-      POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: mysecretpassword
-    ports:
-      - "5432:5432"
-    volumes:
-      - postgres_data:/var/lib/postgresql/data
-
   app:
     build: .
+    container_name: spring-app
     ports:
       - "8080:8080"
     environment:
-      DATABASE_URL: jdbc:postgresql://db:5432/LegalCase
+      DATABASE_URL: jdbc:postgresql://db.cpmimhchaxwixuygmcse.supabase.co:5432/postgres
       DB_USER: postgres
-      DB_PASSWORD: tasneemgad
+      DB_PASSWORD: Tasneemgad$1 
       SPRING_PROFILES_ACTIVE: prod
-    depends_on:
-      - db
-
-volumes:
-  postgres_data:
