@@ -1,0 +1,13 @@
+spring:
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+  liquibase:
+    contexts: postgres
+    change-log: classpath:db/changelog/db.changelog-master.xml
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:dev}
+
+server:
+  servlet:
+    encoding:
+      charset: UTF-8
