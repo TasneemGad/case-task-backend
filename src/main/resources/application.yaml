@@ -1,18 +1,16 @@
 server:
   port: 8082
-  servlet:
-    encoding:
-      charset: UTF-8
 
 spring:
   datasource:
-    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/LegalCase}
-    username: ${DB_USER:postgres}
-    password: ${DB_PASSWORD:tasneemgad}
+    url: jdbc:postgresql://localhost:5432/LegalCase
+    username: postgres
+    password: tasneemgad
   jpa:
     database-platform: org.hibernate.dialect.PostgreSQLDialect
   liquibase:
     contexts: postgres
-    change-log: classpath:db/changelog/db.changelog-master.xml
-  profiles:
-    active: ${SPRING_PROFILES_ACTIVE:dev}
+    change-log: classpath:/db/changelog/db.changelog-master.xml
+  http:
+    encoding:
+      charset: UTF-8

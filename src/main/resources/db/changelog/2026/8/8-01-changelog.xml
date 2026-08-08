@@ -7,11 +7,11 @@
 
     <!-- 1. Country -->
     <changeSet id="20260808-01" author="Tasneem Gad">
-        <createTable tableName="Country">
+        <createTable tableName="country">
             <column autoIncrement="true" name="id" type="BIGINT">
-                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_Country"/>
+                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_country"/>
             </column>
-            <column name="arabic_name" type="NVARCHAR(255)"/>
+            <column name="arabic_name" type="VARCHAR(255)"/>
             <column name="english_name" type="VARCHAR(255)"/>
             <column name="is_enabled" type="BOOLEAN"/>
             <column name="code" type="VARCHAR(255)"/>
@@ -21,21 +21,21 @@
             <column name="modified_date" type="timestamp"/>
         </createTable>
 
-        <insert tableName="Country">
+        <insert tableName="country">
             <column name="code" value="SAU"/>
             <column name="arabic_name" value="المملكة العربية السعودية"/>
             <column name="english_name" value="Saudi Arabia"/>
             <column name="is_enabled" valueBoolean="true"/>
             <column name="created_date" valueDate="NOW()"/>
         </insert>
-        <insert tableName="Country">
+        <insert tableName="country">
             <column name="code" value="EGY"/>
             <column name="arabic_name" value="مصر"/>
             <column name="english_name" value="Egypt"/>
             <column name="is_enabled" valueBoolean="true"/>
             <column name="created_date" valueDate="NOW()"/>
         </insert>
-        <insert tableName="Country">
+        <insert tableName="country">
             <column name="code" value="UAE"/>
             <column name="arabic_name" value="الإمارات العربية المتحدة"/>
             <column name="english_name" value="United Arab Emirates"/>
@@ -46,11 +46,11 @@
 
     <!-- 2. DefendantType -->
     <changeSet id="20260808-02" author="Tasneem Gad">
-        <createTable tableName="DefendantType">
+        <createTable tableName="defendant_type">
             <column autoIncrement="true" name="id" type="BIGINT">
-                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_DefendantType"/>
+                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_defendant_type"/>
             </column>
-            <column name="arabic_name" type="NVARCHAR(255)"/>
+            <column name="arabic_name" type="VARCHAR(255)"/>
             <column name="english_name" type="VARCHAR(255)"/>
             <column name="is_enabled" type="BOOLEAN"/>
             <column name="code" type="VARCHAR(255)"/>
@@ -60,21 +60,21 @@
             <column name="modified_date" type="timestamp"/>
         </createTable>
 
-        <insert tableName="DefendantType">
+        <insert tableName="defendant_type">
             <column name="code" value="INDIVIDUAL"/>
             <column name="arabic_name" value="فرد"/>
             <column name="english_name" value="Individual"/>
             <column name="is_enabled" valueBoolean="true"/>
             <column name="created_date" valueDate="NOW()"/>
         </insert>
-        <insert tableName="DefendantType">
+        <insert tableName="defendant_type">
             <column name="code" value="COMPANY"/>
             <column name="arabic_name" value="شركة"/>
             <column name="english_name" value="Company"/>
             <column name="is_enabled" valueBoolean="true"/>
             <column name="created_date" valueDate="NOW()"/>
         </insert>
-        <insert tableName="DefendantType">
+        <insert tableName="defendant_type">
             <column name="code" value="MULTIPLE"/>
             <column name="arabic_name" value="متعدد"/>
             <column name="english_name" value="Multiple"/>
@@ -85,11 +85,11 @@
 
     <!-- 3. PlaintiffType -->
     <changeSet id="20260808-03" author="Tasneem Gad">
-        <createTable tableName="PlaintiffType">
+        <createTable tableName="plaintiff_type">
             <column autoIncrement="true" name="id" type="BIGINT">
-                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_PlaintiffType"/>
+                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_plaintiff_type"/>
             </column>
-            <column name="arabic_name" type="NVARCHAR(255)"/>
+            <column name="arabic_name" type="VARCHAR(255)"/>
             <column name="english_name" type="VARCHAR(255)"/>
             <column name="is_enabled" type="BOOLEAN"/>
             <column name="code" type="VARCHAR(255)"/>
@@ -99,21 +99,21 @@
             <column name="modified_date" type="timestamp"/>
         </createTable>
 
-        <insert tableName="PlaintiffType">
+        <insert tableName="plaintiff_type">
             <column name="code" value="INDIVIDUAL"/>
             <column name="arabic_name" value="فرد"/>
             <column name="english_name" value="Individual"/>
             <column name="is_enabled" valueBoolean="true"/>
             <column name="created_date" valueDate="NOW()"/>
         </insert>
-        <insert tableName="PlaintiffType">
+        <insert tableName="plaintiff_type">
             <column name="code" value="COMPANY"/>
             <column name="arabic_name" value="شركة"/>
             <column name="english_name" value="Company"/>
             <column name="is_enabled" valueBoolean="true"/>
             <column name="created_date" valueDate="NOW()"/>
         </insert>
-        <insert tableName="PlaintiffType">
+        <insert tableName="plaintiff_type">
             <column name="code" value="MULTIPLE"/>
             <column name="arabic_name" value="متعدد"/>
             <column name="english_name" value="Multiple"/>
@@ -124,11 +124,11 @@
 
     <!-- 4. LegalCaseStage -->
     <changeSet id="20260808-04" author="Tasneem Gad">
-        <createTable tableName="LegalCaseStage">
+        <createTable tableName="legal_case_stage">
             <column autoIncrement="true" name="id" type="BIGINT">
-                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_LegalCaseStage"/>
+                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_legal_case_stage"/>
             </column>
-            <column name="arabic_name" type="NVARCHAR(255)"/>
+            <column name="arabic_name" type="VARCHAR(255)"/>
             <column name="english_name" type="VARCHAR(255)"/>
             <column name="is_enabled" type="BOOLEAN"/>
             <column name="code" type="VARCHAR(255)"/>
@@ -138,28 +138,28 @@
             <column name="modified_date" type="timestamp"/>
         </createTable>
 
-        <insert tableName="LegalCaseStage">
+        <insert tableName="legal_case_stage">
             <column name="code" value="HEARINGS"/>
             <column name="arabic_name" value="جلسات"/>
             <column name="english_name" value="Hearings"/>
             <column name="is_enabled" valueBoolean="true"/>
             <column name="created_date" valueDate="NOW()"/>
         </insert>
-        <insert tableName="LegalCaseStage">
+        <insert tableName="legal_case_stage">
             <column name="code" value="FILING_CASE"/>
             <column name="arabic_name" value="رفع دعوى"/>
             <column name="english_name" value="Filing Case"/>
             <column name="is_enabled" valueBoolean="true"/>
             <column name="created_date" valueDate="NOW()"/>
         </insert>
-        <insert tableName="LegalCaseStage">
+        <insert tableName="legal_case_stage">
             <column name="code" value="JUDGMENT"/>
             <column name="arabic_name" value="حكم"/>
             <column name="english_name" value="Judgment"/>
             <column name="is_enabled" valueBoolean="true"/>
             <column name="created_date" valueDate="NOW()"/>
         </insert>
-        <insert tableName="LegalCaseStage">
+        <insert tableName="legal_case_stage">
             <column name="code" value="COURT"/>
             <column name="arabic_name" value="محكمة"/>
             <column name="english_name" value="Court"/>
@@ -170,11 +170,11 @@
 
     <!-- 5. CourtType -->
     <changeSet id="20260808-05" author="Tasneem Gad">
-        <createTable tableName="CourtType">
+        <createTable tableName="court_type">
             <column autoIncrement="true" name="id" type="BIGINT">
-                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_CourtType"/>
+                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_court_type"/>
             </column>
-            <column name="arabic_name" type="NVARCHAR(255)"/>
+            <column name="arabic_name" type="VARCHAR(255)"/>
             <column name="english_name" type="VARCHAR(255)"/>
             <column name="is_enabled" type="BOOLEAN"/>
             <column name="code" type="VARCHAR(255)"/>
@@ -184,21 +184,21 @@
             <column name="modified_date" type="timestamp"/>
         </createTable>
 
-        <insert tableName="CourtType">
+        <insert tableName="court_type">
             <column name="code" value="LABOR"/>
             <column name="arabic_name" value="العمالية"/>
             <column name="english_name" value="Labor"/>
             <column name="is_enabled" valueBoolean="true"/>
             <column name="created_date" valueDate="NOW()"/>
         </insert>
-        <insert tableName="CourtType">
+        <insert tableName="court_type">
             <column name="code" value="COMMERCIAL"/>
             <column name="arabic_name" value="التجارية"/>
             <column name="english_name" value="Commercial"/>
             <column name="is_enabled" valueBoolean="true"/>
             <column name="created_date" valueDate="NOW()"/>
         </insert>
-        <insert tableName="CourtType">
+        <insert tableName="court_type">
             <column name="code" value="CIVIL"/>
             <column name="arabic_name" value="المدنية"/>
             <column name="english_name" value="Civil"/>
@@ -207,13 +207,13 @@
         </insert>
     </changeSet>
 
-    <!-- 6. LegalCaseStatus  -->
+    <!-- 6. LegalCaseStatus -->
     <changeSet id="20260808-06" author="Tasneem Gad">
-        <createTable tableName="LegalCaseStatus">
+        <createTable tableName="legal_case_status">
             <column autoIncrement="true" name="id" type="BIGINT">
-                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_LegalCaseStatus"/>
+                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_legal_case_status"/>
             </column>
-            <column name="arabic_name" type="NVARCHAR(255)"/>
+            <column name="arabic_name" type="VARCHAR(255)"/>
             <column name="english_name" type="VARCHAR(255)"/>
             <column name="is_enabled" type="BOOLEAN"/>
             <column name="code" type="VARCHAR(255)"/>
@@ -223,21 +223,21 @@
             <column name="modified_date" type="timestamp"/>
         </createTable>
 
-        <insert tableName="LegalCaseStatus">
+        <insert tableName="legal_case_status">
             <column name="code" value="URGENT"/>
             <column name="arabic_name" value="عاجلة"/>
             <column name="english_name" value="Urgent"/>
             <column name="is_enabled" valueBoolean="true"/>
             <column name="created_date" valueDate="NOW()"/>
         </insert>
-        <insert tableName="LegalCaseStatus">
+        <insert tableName="legal_case_status">
             <column name="code" value="ACTIVE"/>
             <column name="arabic_name" value="ساريه"/>
             <column name="english_name" value="Active"/>
             <column name="is_enabled" valueBoolean="true"/>
             <column name="created_date" valueDate="NOW()"/>
         </insert>
-        <insert tableName="LegalCaseStatus">
+        <insert tableName="legal_case_status">
             <column name="code" value="FINISHED"/>
             <column name="arabic_name" value="منتهية"/>
             <column name="english_name" value="Finished"/>
@@ -248,11 +248,11 @@
 
     <!-- 7. Court -->
     <changeSet id="20260808-07" author="Tasneem Gad">
-        <createTable tableName="Court">
+        <createTable tableName="court">
             <column autoIncrement="true" name="id" type="BIGINT">
-                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_Court"/>
+                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_court"/>
             </column>
-            <column name="arabic_name" type="NVARCHAR(255)"/>
+            <column name="arabic_name" type="VARCHAR(255)"/>
             <column name="english_name" type="VARCHAR(255)"/>
             <column name="is_enabled" type="BOOLEAN"/>
             <column name="code" type="VARCHAR(255)"/>
@@ -264,31 +264,31 @@
             <column name="city_id" type="BIGINT"/>
         </createTable>
 
-        <addForeignKeyConstraint baseTableName="Court" baseColumnNames="court_type_id"
-                                 referencedTableName="CourtType" referencedColumnNames="id"
+        <addForeignKeyConstraint baseTableName="court" baseColumnNames="court_type_id"
+                                 referencedTableName="court_type" referencedColumnNames="id"
                                  constraintName="fk_court_court_type"/>
 
-        <addForeignKeyConstraint baseTableName="Court" baseColumnNames="city_id"
-                                 referencedTableName="City" referencedColumnNames="id"
+        <addForeignKeyConstraint baseTableName="court" baseColumnNames="city_id"
+                                 referencedTableName="city" referencedColumnNames="id"
                                  constraintName="fk_court_city"/>
     </changeSet>
 
     <!-- 8. Alter City -->
     <changeSet id="20260808-08" author="Tasneem Gad">
-        <addColumn tableName="City">
+        <addColumn tableName="city">
             <column name="country_id" type="BIGINT"/>
         </addColumn>
 
-        <addForeignKeyConstraint baseTableName="City" baseColumnNames="country_id"
-                                 referencedTableName="Country" referencedColumnNames="id"
+        <addForeignKeyConstraint baseTableName="city" baseColumnNames="country_id"
+                                 referencedTableName="country" referencedColumnNames="id"
                                  constraintName="fk_city_country"/>
     </changeSet>
 
     <!-- 9. LegalCase -->
     <changeSet id="20260808-09" author="Tasneem Gad">
-        <createTable tableName="LegalCase">
+        <createTable tableName="legal_case">
             <column autoIncrement="true" name="id" type="BIGINT">
-                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_LegalCase"/>
+                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_legal_case"/>
             </column>
             <column name="legal_case_number" type="VARCHAR(255)">
                 <constraints nullable="false" unique="true"/>
@@ -302,7 +302,7 @@
             <column name="stage_id" type="BIGINT"/>
             <column name="court_id" type="BIGINT"/>
             <column name="status_id" type="BIGINT"/>
-            <column name="arabic_name" type="NVARCHAR(255)"/>
+            <column name="arabic_name" type="VARCHAR(255)"/>
             <column name="english_name" type="VARCHAR(255)"/>
             <column name="is_enabled" type="BOOLEAN"/>
             <column name="code" type="VARCHAR(255)"/>
@@ -312,24 +312,24 @@
             <column name="modified_date" type="timestamp"/>
         </createTable>
 
-        <addForeignKeyConstraint baseTableName="LegalCase" baseColumnNames="defendant_type_id"
-                                 referencedTableName="DefendantType" referencedColumnNames="id"
+        <addForeignKeyConstraint baseTableName="legal_case" baseColumnNames="defendant_type_id"
+                                 referencedTableName="defendant_type" referencedColumnNames="id"
                                  constraintName="fk_legal_case_defendant_type"/>
 
-        <addForeignKeyConstraint baseTableName="LegalCase" baseColumnNames="plaintiff_type_id"
-                                 referencedTableName="PlaintiffType" referencedColumnNames="id"
+        <addForeignKeyConstraint baseTableName="legal_case" baseColumnNames="plaintiff_type_id"
+                                 referencedTableName="plaintiff_type" referencedColumnNames="id"
                                  constraintName="fk_legal_case_plaintiff_type"/>
 
-        <addForeignKeyConstraint baseTableName="LegalCase" baseColumnNames="stage_id"
-                                 referencedTableName="LegalCaseStage" referencedColumnNames="id"
+        <addForeignKeyConstraint baseTableName="legal_case" baseColumnNames="stage_id"
+                                 referencedTableName="legal_case_stage" referencedColumnNames="id"
                                  constraintName="fk_legal_case_stage"/>
 
-        <addForeignKeyConstraint baseTableName="LegalCase" baseColumnNames="court_id"
-                                 referencedTableName="Court" referencedColumnNames="id"
+        <addForeignKeyConstraint baseTableName="legal_case" baseColumnNames="court_id"
+                                 referencedTableName="court" referencedColumnNames="id"
                                  constraintName="fk_legal_case_court"/>
 
-        <addForeignKeyConstraint baseTableName="LegalCase" baseColumnNames="status_id"
-                                 referencedTableName="LegalCaseStatus" referencedColumnNames="id"
+        <addForeignKeyConstraint baseTableName="legal_case" baseColumnNames="status_id"
+                                 referencedTableName="legal_case_status" referencedColumnNames="id"
                                  constraintName="fk_legal_case_status"/>
     </changeSet>
 
