@@ -3,7 +3,7 @@
         xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
-                            http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.27.xsd">
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.24.xsd">
 
     <!-- 1. Country -->
     <changeSet id="20260808-01" author="Tasneem Gad">
@@ -245,7 +245,87 @@
             <column name="created_date" valueDate="NOW()"/>
         </insert>
     </changeSet>
-
+    <!-- 6b. City -->
+   <changeSet id="20260808-06b" author="Tasneem Gad">
+        <createTable tableName="city">
+            <column autoIncrement="true" name="id" type="BIGINT">
+                <constraints nullable="false" primaryKey="true" primaryKeyName="pk_city"/>
+            </column>
+            <column name="arabic_name" type="VARCHAR(255)"/>
+            <column name="english_name" type="VARCHAR(255)"/>
+            <column name="is_enabled" type="BOOLEAN"/>
+            <column name="code" type="VARCHAR(255)"/>
+            <column name="created_by" type="VARCHAR(255)"/>
+            <column name="modified_by" type="VARCHAR(255)"/>
+            <column name="created_date" type="timestamp"/>
+            <column name="modified_date" type="timestamp"/>
+        </createTable>
+ 
+        <insert tableName="city">
+            <column name="code" value="CAI"/>
+            <column name="arabic_name" value="القاهرة"/>
+            <column name="english_name" value="Cairo"/>
+            <column name="is_enabled" valueBoolean="true"/>
+            <column name="created_date" valueDate="NOW()"/>
+        </insert>
+        <insert tableName="city">
+            <column name="code" value="ALX"/>
+            <column name="arabic_name" value="الإسكندرية"/>
+            <column name="english_name" value="Alexandria"/>
+            <column name="is_enabled" valueBoolean="true"/>
+            <column name="created_date" valueDate="NOW()"/>
+        </insert>
+        <insert tableName="city">
+            <column name="code" value="GIZ"/>
+            <column name="arabic_name" value="الجيزة"/>
+            <column name="english_name" value="Giza"/>
+            <column name="is_enabled" valueBoolean="true"/>
+            <column name="created_date" valueDate="NOW()"/>
+        </insert>
+        <insert tableName="city">
+            <column name="code" value="RUH"/>
+            <column name="arabic_name" value="الرياض"/>
+            <column name="english_name" value="Riyadh"/>
+            <column name="is_enabled" valueBoolean="true"/>
+            <column name="created_date" valueDate="NOW()"/>
+        </insert>
+        <insert tableName="city">
+            <column name="code" value="JED"/>
+            <column name="arabic_name" value="جدة"/>
+            <column name="english_name" value="Jeddah"/>
+            <column name="is_enabled" valueBoolean="true"/>
+            <column name="created_date" valueDate="NOW()"/>
+        </insert>
+        <insert tableName="city">
+            <column name="code" value="MEC"/>
+            <column name="arabic_name" value="مكة المكرمة"/>
+            <column name="english_name" value="Mecca"/>
+            <column name="is_enabled" valueBoolean="true"/>
+            <column name="created_date" valueDate="NOW()"/>
+        </insert>
+        <insert tableName="city">
+            <column name="code" value="DXB"/>
+            <column name="arabic_name" value="دبي"/>
+            <column name="english_name" value="Dubai"/>
+            <column name="is_enabled" valueBoolean="true"/>
+            <column name="created_date" valueDate="NOW()"/>
+        </insert>
+        <insert tableName="city">
+            <column name="code" value="AUH"/>
+            <column name="arabic_name" value="أبوظبي"/>
+            <column name="english_name" value="Abu Dhabi"/>
+            <column name="is_enabled" valueBoolean="true"/>
+            <column name="created_date" valueDate="NOW()"/>
+        </insert>
+        <insert tableName="city">
+            <column name="code" value="SHJ"/>
+            <column name="arabic_name" value="الشارقة"/>
+            <column name="english_name" value="Sharjah"/>
+            <column name="is_enabled" valueBoolean="true"/>
+            <column name="created_date" valueDate="NOW()"/>
+        </insert>
+    </changeSet>
+ 
     <!-- 7. Court -->
     <changeSet id="20260808-07" author="Tasneem Gad">
         <createTable tableName="court">
